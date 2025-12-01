@@ -2,6 +2,17 @@
 
 > Automate Process Explorer to enable multiple Roblox instances on a single Windows machine.
 
+<div align="center">
+
+⚠️ **WARNING** ⚠️
+
+**This tool requires administrator privileges and modifies system processes.**
+- I am aware of the issue that it does not detect when the lower pane that shows handles is open or not, so it closes it if it was originally opened before running.
+- Ensure your usage complies with Roblox's Terms of Service
+- The authors are not responsible for any issues, bans, or problems that may arise
+
+</div>
+
 [![Windows](https://img.shields.io/badge/Windows-10%2F11-blue.svg)](https://www.microsoft.com/windows)
 [![AutoHotkey](https://img.shields.io/badge/AutoHotkey-v2.0-green.svg)](https://www.autohotkey.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
